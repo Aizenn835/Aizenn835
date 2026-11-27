@@ -31,8 +31,8 @@
 
 | Project | Description | Tech Stack |
 | --- | --- | --- |
-| [SwiftCart](https://github.com/Aizenn835/vendora-backend-v2-e-commerce) | E-commerce backend with product management, authentication, and seller features. | Java, Spring Boot, PostgreSQL |
-| [SwiftCart Frontend](https://github.com/Aizenn835/vendora-frontend-v2-e-commerce) | Frontend for my e-commerce project. | JavaScript |
+| [Vendora](https://github.com/Aizenn835/vendora-backend-v2-e-commerce) | E-commerce backend with product management, authentication, and seller features. | Java, Spring Boot, PostgreSQL |
+| [Data Structure and Algorithm](https://github.com/Aizenn835/DataStructuresAndAlgorithm) | Frontend for my e-commerce project. | JavaScript |
 | [Face Recognition](https://github.com/Aizenn835/Face-Recognition) | A computer vision project exploring face recognition. | Python, OpenCV |
 | [Web Security Learning](https://github.com/Aizenn835/web-security-learning) | My journey learning web security and ethical penetration testing. | Security, Networking |
 
