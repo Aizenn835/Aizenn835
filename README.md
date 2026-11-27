@@ -1,115 +1,87 @@
-<div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · aizenn835</sub></p>
-<h1>Lei Justine Clemente</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>C++ | Computer Vision | Java | Spring Boot | JavaScript | Frontend &amp; Backend Developer | API Builder</p>
-<p><strong>● Building and sharing work in public</strong></p>
-
-<p><a href="https://github.com/aizenn835">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/197593337?u=364a9f51890a009599eae0309627174e52685877&amp;v=4" width="180" alt="Lei Justine Clemente GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Java · JavaScript · CSS</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>26 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>338 contributions · 150 active days</p></td>
-</tr>
-</table>
-
-<p><sub>C++ | Computer Vision | Java | Spring Boot | JavaScript | Frontend &amp; Backend Developer | API Builder</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>26</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>338</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+<h1 align="center">Hey, I'm Lei Justine 👋</h1>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=aizenn835&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197593337%3Fu%3D364a9f51890a009599eae0309627174e52685877%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=aizenn835&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197593337%3Fu%3D364a9f51890a009599eae0309627174e52685877%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Lei Justine Clemente GitHub proof metrics" />
-</picture>
+  <b>Backend Developer in Progress | Java • Spring Boot • PostgreSQL</b>
 </p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=aizenn835&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197593337%3Fu%3D364a9f51890a009599eae0309627174e52685877%26v%3D4&repos=aizenn835%2FDataStructuresAndAlgorithm%2Caizenn835%2FFADEC%2Caizenn835%2Fe-commerce-frontend%2Caizenn835%2Fecommerce-backend&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=aizenn835&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197593337%3Fu%3D364a9f51890a009599eae0309627174e52685877%26v%3D4&repos=aizenn835%2FDataStructuresAndAlgorithm%2Caizenn835%2FFADEC%2Caizenn835%2Fe-commerce-frontend%2Caizenn835%2Fecommerce-backend&v=recruiter-projects-1&mode=dark" width="100%" alt="Lei Justine Clemente selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Aizenn835/DataStructuresAndAlgorithm">DataStructuresAndAlgorithm</a></h3>
-<p>Sharing my knowledges about data structure and algorithms in java</p>
-<p><sub>Java · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Aizenn835/DataStructuresAndAlgorithm">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Aizenn835/FADEC">FADEC</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Aizenn835/e-commerce-frontend">e-commerce-frontend</a></h3><p>A selected public project.</p><p><sub>CSS · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Aizenn835/ecommerce-backend">ecommerce-backend</a></h3><p>A selected public project.</p><p><sub>Java · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=aizenn835&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197593337%3Fu%3D364a9f51890a009599eae0309627174e52685877%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=aizenn835&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197593337%3Fu%3D364a9f51890a009599eae0309627174e52685877%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Lei Justine Clemente technology stack" />
-</picture>
+  Building things, breaking things, and learning how to make them better.
 </p>
-
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Java</strong><br /><sub>39% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>23% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>22% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>14% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=aizenn835&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197593337%3Fu%3D364a9f51890a009599eae0309627174e52685877%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=aizenn835&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197593337%3Fu%3D364a9f51890a009599eae0309627174e52685877%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Lei Justine Clemente contribution activity" />
-</picture>
+  <a href="https://github.com/Aizenn835">
+    <img src="https://komarev.com/ghpvc/?username=Aizenn835&style=flat-square&color=blueviolet" alt="Profile views" />
+  </a>
 </p>
 
-<hr />
+---
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/aizenn835">GitHub</a></td>
-</tr>
-</table>
+### 🧑‍💻 About Me
 
-<p align="center"><sub>Lei Justine Clemente · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+- 🎓 3rd-year BSIT student at La Consolacion University of the Philippines.
+- ☕ Currently focusing on Java, Spring Boot, and backend development.
+- 🔧 Interested in building REST APIs, working with databases, and understanding how systems communicate.
+- 🌱 Currently learning more about networking, Linux, and cybersecurity.
+- 🎯 Working toward becoming a better developer by building projects and solving problems.
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+| --- | --- | --- |
+| [SwiftCart](https://github.com/Aizenn835/vendora-backend-v2-e-commerce) | E-commerce backend with product management, authentication, and seller features. | Java, Spring Boot, PostgreSQL |
+| [SwiftCart Frontend](https://github.com/Aizenn835/vendora-frontend-v2-e-commerce) | Frontend for my e-commerce project. | JavaScript |
+| [Face Recognition](https://github.com/Aizenn835/Face-Recognition) | A computer vision project exploring face recognition. | Python, OpenCV |
+| [Web Security Learning](https://github.com/Aizenn835/web-security-learning) | My journey learning web security and ethical penetration testing. | Security, Networking |
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,python,cpp" alt="Java, JavaScript, Python, C++" />
+</p>
+
+**Backend & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,postgres,hibernate" alt="Spring, PostgreSQL, Hibernate" />
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,idea,vscode" alt="Git, GitHub, Linux, IntelliJ IDEA, VS Code" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aizenn835&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aizenn835&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+---
+
+### 🌱 Currently Working On
+
+- Improving my Spring Boot and REST API development skills.
+- Building projects that strengthen my understanding of backend systems.
+- Learning networking and Linux fundamentals.
+
+---
+
+<p align="center">
+  <i>"The goal isn't just to make it work. It's to understand why it works."</i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Aizenn835">GitHub</a> •
+  <a href="https://www.linkedin.com/in/lei-justine-clemente-5b2800333">LinkedIn</a>
+</p>
