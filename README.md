@@ -2,7 +2,7 @@
 <h1 align="center">Hey, I'm Lei Justine Clemente👋</h1>
 
 <p align="center">
-  <b>Backend Developer in Progress | Java • Spring Boot • PostgreSQL</b>
+  <b>FullStack Developer in Progress |React • Spring Boot • PostgreSQL</b>
 </p>
 
 <p align="center">
