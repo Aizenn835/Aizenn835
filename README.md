@@ -49,22 +49,13 @@
 **Backend & Databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,postgres,hibernate" alt="Spring, PostgreSQL, Hibernate" />
+  <img src="https://skillicons.dev/icons?i=spring,postgres,hibernate,docker" alt="Spring, PostgreSQL, Hibernate , Docker" />
 </p>
 
 **Tools & Platforms**
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,linux,idea,vscode" alt="Git, GitHub, Linux, IntelliJ IDEA, VS Code" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aizenn835&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aizenn835&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
@@ -78,7 +69,8 @@
 ---
 
 <p align="center">
-  <i>"The goal isn't just to make it work. It's to understand why it works."</i>
+  <i>"The most disastrous thing that you can ever learn is your first programming language." - Alan Kay</i>
+
 </p>
 
 <p align="center">
