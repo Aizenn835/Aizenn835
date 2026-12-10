@@ -46,6 +46,12 @@
   <img src="https://skillicons.dev/icons?i=java,js,python,cpp" alt="Java, JavaScript, Python, C++" />
 </p>
 
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="Html, Css , JavaScript , React" />
+</p>
+
 **Backend & Databases**
 
 <p>
