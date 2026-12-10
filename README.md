@@ -49,7 +49,7 @@
 **Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="Html, Css , JavaScript , React" />
+  <img src="https://skillicons.dev/icons?i=html,css,react" alt="Html, Css , React" />
 </p>
 
 **Backend & Databases**
