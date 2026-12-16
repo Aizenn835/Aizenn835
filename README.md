@@ -61,7 +61,7 @@
 **Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,idea,vscode" alt="Git, GitHub, Linux, IntelliJ IDEA, VS Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,idea,vscode,claude" alt="Git, GitHub, Linux, IntelliJ IDEA, VS Code" />
 </p>
 
 ---
